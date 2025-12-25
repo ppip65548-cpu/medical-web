@@ -1,0 +1,41 @@
+.app {
+  position: relative;
+  width: 360px;
+  margin: auto;
+}
+
+.bg {
+  width: 100%;
+}
+
+.icon {
+  position: absolute;
+  top: 40%;
+  width: 12%;
+  height: 12%;
+}
+
+/* 가로로 4개 */
+.list { left: 10%; }
+.ai   { left: 32%; }
+.chat { left: 54%; }
+.drug { left: 76%; }
+
+/* 나가기 / 홈 버튼 공통 */
+.exit {
+  position: absolute;
+  width: 10%;
+  height: 8%;
+}
+
+/* 상단 왼쪽 나가기 */
+.top-exit {
+  top: 3%;
+  left: 3%;
+}
+
+/* 하단 왼쪽 홈 */
+.bottom-home {
+  bottom: 3%;
+  left: 3%;
+}
